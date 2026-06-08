@@ -1,1 +1,1 @@
-# IGRN-method
+Educational Python code demonstrating 1D FEM discretization and Iteratively Regularized Gauss-Newton (IGRN) method, for master students of the lecture “Regularization Theory: From Functional Analysis to Machine Learning”.
